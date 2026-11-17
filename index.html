@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Seungbo Shim — Electronic Engineering at Kyung Hee University. Research and projects in computer architecture, SoC architecture, and memory systems.">
+  <meta name="theme-color" content="#f7f7f3">
+  <meta property="og:title" content="Seungbo Shim | Hardware & Systems">
+  <meta property="og:description" content="Computer Architecture · System-on-Chip Architecture · Memory Systems. Research, selected projects, and CV.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kdukbe.github.io/">
+  <title>Seungbo Shim | Hardware & Systems</title>
+  <link rel="canonical" href="https://kdukbe.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#home" aria-label="Seungbo Shim, home">SEUNGBO SHIM<span aria-hidden="true">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cv" href="assets/Seungbo_Shim_CV.pdf">CV <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="home" class="hero" aria-labelledby="name">
+      <div class="hero-main">
+        <p class="eyebrow">Electronic Engineering · Kyung Hee University</p>
+        <h1 id="name">Seungbo Shim</h1>
+        <p class="hero-description">Exploring how hardware architecture shapes performance, power, and efficiency.</p>
+        <p class="intro">I am an undergraduate researcher at AION Lab, Kyung Hee University. My work spans low-power neural processing, adaptive memory transfers, and processor microarchitecture.</p>
+        <div class="hero-links">
+          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="assets/Seungbo_Shim_CV.pdf">View CV <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <aside class="interests" aria-labelledby="interests-title">
+        <p id="interests-title" class="eyebrow">Research interests</p>
+        <ol>
+          <li><span class="mono">01</span>Computer<br>Architecture</li>
+          <li><span class="mono">02</span>System-on-Chip<br>Architecture</li>
+          <li><span class="mono">03</span>Memory<br>Systems</li>
+        </ol>
+      </aside>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Selected projects</h2>
+        <span class="section-caption">Architecture → RTL → Verification → PPA</span>
+      </div>
+
+      <article class="project">
+        <div class="project-label"><span class="mono">01 / RESEARCH</span><span>Jun – Oct 2026</span></div>
+        <div class="project-body">
+          <h3>Event-driven <br>Neural Processor</h3>
+          <p class="project-subtitle">16-channel spike detection &amp; shared feature extraction</p>
+          <p>Designed and verified a Zynq-based neural processor. Optimized frequency, FIFO capacity, and RTL, then added event-driven clock control.</p>
+          <p class="project-result"><strong>36.6–40.3% lower estimated core dynamic power</strong><span>Compared with 8 MHz always-on across four workloads; post-route activity-based analysis.</span></p>
+          <ul class="tags" aria-label="Technologies"><li>Verilog</li><li>SystemVerilog</li><li>Zynq</li><li>Vivado / Vitis</li></ul>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/kdukbe/Neural-Event-Processor">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> — Neural Processor</span></a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-label"><span class="mono">02 / INDEPENDENT</span><span>Jun – Sep 2026</span></div>
+        <div class="project-body">
+          <h3>AdaptiveDMA-SoC</h3>
+          <p class="project-subtitle">CPU-latency-aware bandwidth control for shared DDR</p>
+          <p>Built a 64-bit AXI4 DMA that adjusts bandwidth using CPU latency feedback. Evaluated the throughput–latency trade-off under shared-DDR contention on Zynq.</p>
+          <p class="project-result"><strong>11.71% higher DMA throughput</strong><span>Compared with fixed 50% bandwidth regulation; CPU latency limit violation rate of 5.67%.</span></p>
+          <ul class="tags" aria-label="Technologies"><li>AXI4</li><li>Verilog</li><li>C / Python</li><li>Zynq</li></ul>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/kdukbe/AdaptiveDMA-SoC">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> — AdaptiveDMA</span></a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-label"><span class="mono">03 / COURSE PROJECT</span><span>Apr – May 2026</span></div>
+        <div class="project-body">
+          <h3>RV32I Processor <br>for 8×8 GEMM</h3>
+          <p class="project-subtitle">Workload-aware microarchitecture &amp; PPA optimization</p>
+          <p>Redesigned a provided single-cycle core as a five-stage pipeline. My role in the two-person team covered pipeline RTL, hazard handling, and PPA optimization.</p>
+          <p class="project-result"><strong>23.9% lower estimated total power · 5.5% smaller area</strong><span>Optimized RTL versus the initial five-stage design, at the same 4 ns timing constraint.</span></p>
+          <ul class="tags" aria-label="Technologies"><li>RV32I</li><li>Verilog</li><li>Design Compiler</li><li>VCS</li></ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="background" class="section background" aria-labelledby="background-title">
+      <div class="section-heading"><h2 id="background-title">Background</h2></div>
+      <div class="background-grid">
+        <div>
+          <h3 class="group-title">Research experience</h3>
+          <div class="entry"><p class="date">Jun 2026 – Present</p><h4>Undergraduate Researcher</h4><p>AION Lab · Kyung Hee University</p><p class="muted">FPGA-based neural signal processing and low-power hardware design.</p></div>
+        </div>
+        <div>
+          <h3 class="group-title">Education</h3>
+          <div class="entry"><p class="date">Mar 2022 – Present</p><h4>Kyung Hee University</h4><p>B.S. Candidate, Electronic Engineering</p><p class="muted">Yongin, Korea · GPA 4.05 / 4.3</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s connect.</h2><p>For research and project conversations.</p></div>
+      <div class="contact-links"><a href="mailto:tmdqh629@khu.ac.kr">tmdqh629@khu.ac.kr <span aria-hidden="true">↗</span></a><a href="https://github.com/kdukbe">GitHub / kdukbe <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© 2026 Seungbo Shim</span><a href="#home">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>
