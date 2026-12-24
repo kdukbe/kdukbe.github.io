@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 540 390" fill="none" stroke="#244bb1" stroke-linejoin="round">
+  <defs>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="13" height="13">
+      <circle cx="6.5" cy="6.5" r=".92" stroke="none" fill="#b6c9ed"/>
+    </pattern>
+    <radialGradient id="fade"><stop offset=".45" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="paper"><ellipse cx="270" cy="195" rx="292" ry="210" fill="url(#fade)"/></mask>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="4" height="4">
+      <path d="M1 0V4" stroke-width="1.2" stroke="#90aee9"/>
+    </pattern>
+    <pattern id="cells" patternUnits="userSpaceOnUse" width="5" height="5">
+      <rect width="3.5" height="3.5" stroke="none" fill="#5881dd"/>
+    </pattern>
+    <pattern id="fine" patternUnits="userSpaceOnUse" width="3" height="3">
+      <path d="M0 1H3" stroke="#e1edff"/>
+    </pattern>
+    <g id="bus" stroke="#6086d4" stroke-width="1.2">
+      <path d="M-77 -60H-101L-119 -78H-147 M-77 -48H-106L-132 -74H-166L-175 -65H-193 M-77 -36H-112L-131 -55H-160 M-77 -24H-119L-137 -42H-176L-192 -26 M-77 -12H-145 M-77 0H-163L-179 -16H-212 M-77 12H-125L-144 31H-177 M-77 24H-120L-143 47H-158 M-77 36H-110L-140 66H-169 M-77 48H-105L-119 62 M-77 60H-98L-119 81H-151"/>
+      <g fill="#fbfcff" stroke-width="1.5">
+        <circle cx="-147" cy="-78" r="3"/><circle cx="-193" cy="-65" r="3"/><circle cx="-160" cy="-55" r="3"/>
+        <circle cx="-192" cy="-26" r="3"/><circle cx="-145" cy="-12" r="3"/><circle cx="-212" cy="-16" r="3"/>
+        <circle cx="-177" cy="31" r="3"/><circle cx="-158" cy="47" r="3"/><circle cx="-169" cy="66" r="3"/>
+        <circle cx="-119" cy="62" r="3"/><circle cx="-151" cy="81" r="3"/>
+      </g>
+    </g>
+    <g id="pads">
+      <path d="M-65 -76H65" stroke-width="6" stroke-dasharray="5 3" stroke="#426ed1"/>
+      <path d="M-65 -71H65" stroke-width="2.5" stroke-dasharray="5 3" stroke="#8ea9e8"/>
+    </g>
+    <g id="core" stroke-width=".92" stroke="#224bb4">
+      <rect width="43" height="43" rx="1.5" fill="#c3d6ff"/>
+      <rect x="3" y="3" width="10" height="37" fill="#4774db"/>
+      <rect x="3" y="3" width="10" height="37" fill="url(#fine)"/>
+      <path d="M16 3H40V12H16Z" fill="url(#cells)"/>
+      <rect x="16" y="15" width="15" height="15" fill="#f2f7ff"/>
+      <path d="M19 18H28V27H19Z" fill="#456bd1"/>
+      <rect x="34" y="15" width="6" height="25" fill="#658de4"/>
+      <rect x="16" y="33" width="15" height="7" fill="url(#hatch)"/>
+    </g>
+    <g id="side">
+      <path d="M-170 0L0 86.7V97.7L-170 11Z" fill="#dae7ff"/>
+      <path d="M-165 8L-5 89.6" stroke="#355fc7" stroke-width="7" stroke-dasharray="2.8 4.6"/>
+    </g>
+    <g id="balls">
+      <circle r="3.6" fill="#c4dbff" stroke="#365db8"/>
+      <circle cx="0" cy="-1.2" r="1.3" fill="white" stroke="none"/>
+    </g>
+  </defs>
+  <rect width="540" height="390" stroke="none" fill="url(#dots)" mask="url(#paper)"/>
+  <!-- Board traces, substrate and contact pads. -->
+  <g transform="matrix(1 .51 -1 .51 270 240)">
+    <use xlink:href="#bus"/><use xlink:href="#bus" transform="rotate(90)"/>
+    <use xlink:href="#bus" transform="rotate(180)"/><use xlink:href="#bus" transform="rotate(270)"/>
+  </g>
+  <g transform="translate(270 234)">
+    <use xlink:href="#balls" x="5" y="89.5"/><use xlink:href="#balls" x="-5" y="89.5"/>
+    <use xlink:href="#balls" x="15" y="84.3"/><use xlink:href="#balls" x="-15" y="84.3"/>
+    <use xlink:href="#balls" x="25" y="79.3"/><use xlink:href="#balls" x="-25" y="79.3"/>
+    <use xlink:href="#balls" x="35" y="74.2"/><use xlink:href="#balls" x="-35" y="74.2"/>
+    <use xlink:href="#balls" x="45" y="69.0"/><use xlink:href="#balls" x="-45" y="69.0"/>
+    <use xlink:href="#balls" x="55" y="64.0"/><use xlink:href="#balls" x="-55" y="64.0"/>
+    <use xlink:href="#balls" x="65" y="58.9"/><use xlink:href="#balls" x="-65" y="58.9"/>
+    <use xlink:href="#balls" x="75" y="53.8"/><use xlink:href="#balls" x="-75" y="53.8"/>
+    <use xlink:href="#balls" x="85" y="48.6"/><use xlink:href="#balls" x="-85" y="48.6"/>
+    <use xlink:href="#balls" x="95" y="43.5"/><use xlink:href="#balls" x="-95" y="43.5"/>
+    <use xlink:href="#balls" x="105" y="38.4"/><use xlink:href="#balls" x="-105" y="38.4"/>
+    <use xlink:href="#balls" x="115" y="33.4"/><use xlink:href="#balls" x="-115" y="33.4"/>
+    <use xlink:href="#balls" x="125" y="28.3"/><use xlink:href="#balls" x="-125" y="28.3"/>
+    <use xlink:href="#balls" x="135" y="23.2"/><use xlink:href="#balls" x="-135" y="23.2"/>
+    <use xlink:href="#balls" x="145" y="18.0"/><use xlink:href="#balls" x="-145" y="18.0"/>
+  </g>
+  <g transform="translate(270 218)" stroke-width="1.4">
+    <use xlink:href="#side"/><use xlink:href="#side" transform="scale(-1 1)"/>
+    <path d="M-170 0L0 86.7 170 0 0 -86.7Z" fill="#f0f5ff"/>
+    <g transform="matrix(1 .51 -1 .51 0 0)">
+      <use xlink:href="#pads"/><use xlink:href="#pads" transform="rotate(90)"/>
+      <use xlink:href="#pads" transform="rotate(180)"/><use xlink:href="#pads" transform="rotate(270)"/>
+      <rect x="-64" y="-64" width="128" height="128" fill="url(#cells)" stroke-width="1.2"/>
+      <circle cx="-75" cy="75" r="2.2" fill="#315fcb"/>
+    </g>
+  </g>
+  <g stroke-width="1" stroke="#436dca" stroke-dasharray="3 4">
+    <path d="M144 134V218M396 134V218M270 198V282"/>
+  </g>
+  <!-- Interconnect layer -->
+  <g transform="translate(270 173)" stroke-width="1.4">
+    <path d="M-141 0L0 72 141 0V9L0 81 -141 9Z" fill="#1f49b6"/>
+    <path d="M0 72V81" stroke="white"/>
+    <path d="M-141 0L0 72 141 0 0 -72Z" fill="#426fe5"/>
+    <path d="M-126 0L0 64 126 0 0 -64Z" stroke="#bbd5ff" stroke-width="1.3"/>
+    <path d="M-130 0L0 66.3 130 0" stroke="#fff" stroke-dasharray="3 4" stroke-width="2.6"/>
+    <path d="M-108 0L0 55 108 0 0 -55Z" fill="url(#hatch)" stroke="#d9eaff"/>
+  </g>
+  <!-- Conceptual die floorplan -->
+  <g transform="translate(270 112)" stroke-width="1.5">
+    <path d="M-126 0L0 64.26 126 0V13L0 77.26 -126 13Z" fill="#d6e7ff"/>
+    <path d="M0 64.26L126 0V13L0 77.26Z" fill="#88aafa"/>
+    <path d="M-126 6L0 70.26 126 6" stroke-width="1"/>
+    <g transform="matrix(1 .51 -1 .51 0 0)">
+      <rect x="-63" y="-63" width="126" height="126" fill="#fcfdff"/>
+      <rect x="-59" y="-59" width="118" height="118" fill="#edf3ff" stroke-width="1"/>
+      <rect x="-56" y="-56" width="112" height="112" fill="none" stroke="#3568cc" stroke-width="3.8" stroke-dasharray="1.3 2.5"/>
+      <rect x="-51" y="-51" width="102" height="102" stroke-width=".8"/>
+      <use xlink:href="#core" x="-48" y="-48"/>
+      <use xlink:href="#core" x="-48" y="-48" transform="rotate(90)"/>
+      <use xlink:href="#core" x="-48" y="-48" transform="rotate(180)"/>
+      <use xlink:href="#core" x="-48" y="-48" transform="rotate(270)"/>
+      <path d="M-48 -1.5H48M-48 1.5H48M-1.5 -48V48M1.5 -48V48" stroke="#547bd7" stroke-width="1.2"/>
+    </g>
+  </g>
+</svg>

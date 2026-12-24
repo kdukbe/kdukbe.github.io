@@ -1,11 +1,12 @@
 # Seungbo Shim
 
-Personal website: https://kdukbe.github.io/
+[Personal website](https://kdukbe.github.io/) · Electronic engineering at Kyung Hee University
 
-- `index.html`: profile, research, projects, and contact information
-- `style.css`: responsive layout and visual style
-- `assets/`: public CV and favicon
+- `index.html` — profile, project notes, education and contact
+- `style.css` — responsive layout
+- `projects.js` — project dialogs with keyboard navigation
+- `assets/` — illustrations, benchmark trace, favicon and public CV
 
-GitHub Pages publishes the root of the `main` branch. Edit the page or replace a PDF, then commit and push to update the website.
+The DMA plot shows the first 100 adaptive samples from the [board log](https://github.com/kdukbe/AdaptiveDMA-SoC/blob/main/results/final/raw.log). The chip, spike windows and pipeline are illustrations.
 
-Local preview: run `python -m http.server 8000` in this folder and open `http://localhost:8000`.
+Open `index.html` locally to preview. GitHub Pages serves the root of `main`.

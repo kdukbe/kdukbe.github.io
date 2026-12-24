@@ -3,116 +3,159 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Seungbo Shim — Electronic Engineering at Kyung Hee University. Research and projects in computer architecture, SoC architecture, and memory systems.">
-  <meta name="theme-color" content="#f7f7f3">
-  <meta property="og:title" content="Seungbo Shim | Hardware & Systems">
-  <meta property="og:description" content="Computer Architecture · System-on-Chip Architecture · Memory Systems. Research, selected projects, and CV.">
+  <title>Seungbo Shim — Digital Design &amp; Computer Architecture</title>
+  <meta name="description" content="Electronic engineering undergraduate at Kyung Hee University. Selected work in low-power FPGA design, memory systems and RISC-V processors.">
+  <meta name="theme-color" content="#fcfcfa">
+  <meta property="og:title" content="Seungbo Shim — Digital Design &amp; Computer Architecture">
+  <meta property="og:description" content="Undergraduate researcher at AION Lab, Kyung Hee University. Projects, background and CV.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://kdukbe.github.io/">
-  <title>Seungbo Shim | Hardware & Systems</title>
   <link rel="canonical" href="https://kdukbe.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="projects.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header wrap">
-    <a class="wordmark" href="#home" aria-label="Seungbo Shim, home">SEUNGBO SHIM<span aria-hidden="true">.</span></a>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap top">
+    <a href="#home" class="brand"><img src="assets/favicon.svg" width="25" height="25" alt="">Seungbo Shim</a>
     <nav aria-label="Main navigation">
       <a href="#projects">Projects</a>
       <a href="#background">Background</a>
       <a href="#contact">Contact</a>
-      <a class="nav-cv" href="assets/Seungbo_Shim_CV.pdf">CV <span aria-hidden="true">↗</span></a>
+      <a class="cv" href="assets/Seungbo_Shim_CV.pdf" aria-label="View CV (PDF)">CV <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
-
   <main id="main" class="wrap">
-    <section id="home" class="hero" aria-labelledby="name">
-      <div class="hero-main">
-        <p class="eyebrow">Electronic Engineering · Kyung Hee University</p>
-        <h1 id="name">Seungbo Shim</h1>
-        <p class="hero-description">Exploring how hardware architecture shapes performance, power, and efficiency.</p>
-        <p class="intro">I am an undergraduate researcher at AION Lab, Kyung Hee University. My work spans low-power neural processing, adaptive memory transfers, and processor microarchitecture.</p>
-        <div class="hero-links">
-          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="assets/Seungbo_Shim_CV.pdf">View CV <span aria-hidden="true">↗</span></a>
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="kicker">Digital design &amp; computer architecture</p>
+        <h1 id="name">Seungbo Shim<span>.</span></h1>
+        <p class="intro">I study electronic engineering at <strong>Kyung Hee University</strong>. I’m an undergraduate researcher at <strong>AION Lab</strong>, interested in low-power digital circuits, processors and memory systems.</p>
+        <div class="links">
+          <a href="mailto:tmdqh629@khu.ac.kr">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>
+            tmdqh629@khu.ac.kr
+          </a>
+          <a href="https://github.com/kdukbe">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.5 11.5 0 0 0-3.63 22.41c.58.1.79-.25.79-.56v-2.14c-3.21.7-3.88-1.35-3.88-1.35-.52-1.34-1.29-1.7-1.29-1.7-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.34.96.11-.74.41-1.25.74-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.25.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.84 1.18 3.09 0 4.43-2.69 5.4-5.25 5.69.41.35.78 1.05.78 2.13v3.16c0 .31.21.67.79.56A11.5 11.5 0 0 0 12 .8Z"/></svg>
+            GitHub
+          </a>
         </div>
       </div>
-      <aside class="interests" aria-labelledby="interests-title">
-        <p id="interests-title" class="eyebrow">Research interests</p>
-        <ol>
-          <li><span class="mono">01</span>Computer<br>Architecture</li>
-          <li><span class="mono">02</span>System-on-Chip<br>Architecture</li>
-          <li><span class="mono">03</span>Memory<br>Systems</li>
-        </ol>
-      </aside>
+      <img class="chip" src="assets/silicon.svg" width="540" height="390" alt="" fetchpriority="high">
     </section>
-
-    <section id="projects" class="section" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <h2 id="projects-title">Selected projects</h2>
-        <span class="section-caption">Architecture → RTL → Verification → PPA</span>
-      </div>
-
-      <article class="project">
-        <div class="project-label"><span class="mono">01 / RESEARCH</span><span>Jun – Oct 2026</span></div>
-        <div class="project-body">
-          <h3>Event-driven <br>Neural Processor</h3>
-          <p class="project-subtitle">16-channel spike detection &amp; shared feature extraction</p>
-          <p>Designed and verified a Zynq-based neural processor. Optimized frequency, FIFO capacity, and RTL, then added event-driven clock control.</p>
-          <p class="project-result"><strong>36.6–40.3% lower estimated core dynamic power</strong><span>Compared with 8 MHz always-on across four workloads; post-route activity-based analysis.</span></p>
-          <ul class="tags" aria-label="Technologies"><li>Verilog</li><li>SystemVerilog</li><li>Zynq</li><li>Vivado / Vitis</li></ul>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/kdukbe/Neural-Event-Processor">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> — Neural Processor</span></a>
-        </div>
-      </article>
-
-      <article class="project">
-        <div class="project-label"><span class="mono">02 / INDEPENDENT</span><span>Jun – Sep 2026</span></div>
-        <div class="project-body">
-          <h3>AdaptiveDMA-SoC</h3>
-          <p class="project-subtitle">CPU-latency-aware bandwidth control for shared DDR</p>
-          <p>Built a 64-bit AXI4 DMA that adjusts bandwidth using CPU latency feedback. Evaluated the throughput–latency trade-off under shared-DDR contention on Zynq.</p>
-          <p class="project-result"><strong>11.71% higher DMA throughput</strong><span>Compared with fixed 50% bandwidth regulation; CPU latency limit violation rate of 5.67%.</span></p>
-          <ul class="tags" aria-label="Technologies"><li>AXI4</li><li>Verilog</li><li>C / Python</li><li>Zynq</li></ul>
-        </div>
-        <div class="project-links">
-          <a href="https://github.com/kdukbe/AdaptiveDMA-SoC">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> — AdaptiveDMA</span></a>
-        </div>
-      </article>
-
-      <article class="project">
-        <div class="project-label"><span class="mono">03 / COURSE PROJECT</span><span>Apr – May 2026</span></div>
-        <div class="project-body">
-          <h3>RV32I Processor <br>for 8×8 GEMM</h3>
-          <p class="project-subtitle">Workload-aware microarchitecture &amp; PPA optimization</p>
-          <p>Redesigned a provided single-cycle core as a five-stage pipeline. My role in the two-person team covered pipeline RTL, hazard handling, and PPA optimization.</p>
-          <p class="project-result"><strong>23.9% lower estimated total power · 5.5% smaller area</strong><span>Optimized RTL versus the initial five-stage design, at the same 4 ns timing constraint.</span></p>
-          <ul class="tags" aria-label="Technologies"><li>RV32I</li><li>Verilog</li><li>Design Compiler</li><li>VCS</li></ul>
-        </div>
-      </article>
-    </section>
-
-    <section id="background" class="section background" aria-labelledby="background-title">
-      <div class="section-heading"><h2 id="background-title">Background</h2></div>
-      <div class="background-grid">
-        <div>
-          <h3 class="group-title">Research experience</h3>
-          <div class="entry"><p class="date">Jun 2026 – Present</p><h4>Undergraduate Researcher</h4><p>AION Lab · Kyung Hee University</p><p class="muted">FPGA-based neural signal processing and low-power hardware design.</p></div>
-        </div>
-        <div>
-          <h3 class="group-title">Education</h3>
-          <div class="entry"><p class="date">Mar 2022 – Present</p><h4>Kyung Hee University</h4><p>B.S. Candidate, Electronic Engineering</p><p class="muted">Yongin, Korea · GPA 4.05 / 4.3</p></div>
-        </div>
+    <section id="projects" class="section" aria-labelledby="work-title">
+      <h2 id="work-title">Selected projects</h2>
+      <div class="grid">
+        <article class="project">
+          <img class="diagram" src="assets/events.svg" alt="Illustrative signals from five channels. Shaded windows highlight spikes." width="384" height="218">
+          <h3><a href="#events">Neural Event Processor <span aria-hidden="true">↗</span></a></h3>
+          <p>A 16-channel FPGA design that saves power by running feature extraction only when spikes arrive.</p>
+        </article>
+        <article class="project">
+          <img class="diagram" src="assets/latency.svg" alt="First board run. OFF and ON refer to memory traffic from the second CPU core." width="384" height="218">
+          <h3><a href="#latency">Adaptive DMA <span aria-hidden="true">↗</span></a></h3>
+          <p>A DMA engine uses CPU latency to adjust how fast it copies data in shared DDR memory.</p>
+        </article>
+        <article class="project">
+          <img class="diagram" src="assets/pipeline.svg" alt="Four independent instructions move through five stages. The execute stage is highlighted." width="384" height="218">
+          <h3><a href="#pipeline">RV32I Processor <span aria-hidden="true">↗</span></a></h3>
+          <p>A five-stage RISC-V pipeline tuned for 8 × 8 matrix multiplication under timing and power constraints.</p>
+        </article>
       </div>
     </section>
-
-    <section id="contact" class="contact" aria-labelledby="contact-title">
-      <div><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s connect.</h2><p>For research and project conversations.</p></div>
-      <div class="contact-links"><a href="mailto:tmdqh629@khu.ac.kr">tmdqh629@khu.ac.kr <span aria-hidden="true">↗</span></a><a href="https://github.com/kdukbe">GitHub / kdukbe <span aria-hidden="true">↗</span></a></div>
+    <section id="background" class="section bio" aria-labelledby="bio-title">
+      <h2 id="bio-title">Background</h2>
+      <div>
+        <article>
+          <header><h3>AION Lab</h3><p>Jun 2026 – Present</p></header>
+          <p>Undergraduate researcher · Kyung Hee University</p>
+          <p>FPGA design for low-power neural signal processing</p>
+        </article>
+        <article>
+          <header><h3>Kyung Hee University</h3><p>Mar 2022 – Present</p></header>
+          <p>B.S. candidate in Electronic Engineering · Yongin, Korea</p>
+          <p class="gpa"><span>Cumulative GPA <b>4.06/4.3</b> (4.30/4.5)</span><span>Major GPA <b>4.19/4.3</b> (4.41/4.5)</span></p>
+        </article>
+      </div>
+    </section>
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <div class="links">
+        <a href="mailto:tmdqh629@khu.ac.kr">tmdqh629@khu.ac.kr <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/kdukbe">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="assets/Seungbo_Shim_CV.pdf">CV (PDF) <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
   </main>
   <footer class="wrap"><span>© 2026 Seungbo Shim</span><a href="#home">Back to top <span aria-hidden="true">↑</span></a></footer>
+
+  <!-- Project notes also work as ordinary page sections when scripts are disabled. -->
+  <section class="notes wrap" id="events" aria-labelledby="events-heading">
+    <p class="meta">AION Lab · Jun – Oct 2026</p>
+    <h2 id="events-heading">Neural Event Processor</h2>
+    <figure>
+      <img src="assets/events.svg" width="384" height="218" alt="">
+      <figcaption>Illustrative signals from five channels. Shaded windows highlight spikes.</figcaption>
+    </figure>
+    <p>I kept spike detection active and gated the clock to the shared feature extractor between events. I compared three architectures on an Arty Z7-20 FPGA. All three matched the Python reference for all 504 events in the burst test.</p>
+    <table>
+      <caption>Estimated core dynamic power · Burst input</caption>
+      <tbody>
+        <tr><th scope="row">Always on · 8 MHz</th><td>1.548 mW</td></tr>
+        <tr><th scope="row">Always on · 1 MHz</th><td>1.097 mW</td></tr>
+        <tr><th scope="row">Event-driven · 8 MHz</th><td>0.982 mW</td></tr>
+      </tbody>
+    </table>
+    <p>Across four workloads, the event-driven design reduced estimated core dynamic power by 36.6–40.3% relative to the always-on 8 MHz design. Estimates use post-route switching activity in Vivado.</p>
+    <div class="links">
+      <a href="https://github.com/kdukbe/Neural-Event-Processor">Repository <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/kdukbe/Neural-Event-Processor/blob/main/docs/Neural_Event_Processor_Report.pdf">Report (PDF) <span aria-hidden="true">↗</span></a>
+    </div>
+    <a class="return" href="#projects">Back to projects ↑</a>
+  </section>
+
+  <section class="notes wrap" id="latency" aria-labelledby="latency-heading">
+    <p class="meta">Independent project · Jun – Sep 2026</p>
+    <h2 id="latency-heading">Adaptive DMA</h2>
+    <figure>
+      <img src="assets/latency.svg" width="384" height="218" alt="">
+      <figcaption>First board run. OFF and ON refer to memory traffic from the second CPU core.</figcaption>
+    </figure>
+    <p>I built a 64-bit DMA engine on Zynq and used CPU memory latency as feedback. A hardware controller selects a bandwidth limit as the load changes. I tested seven modes with 300 latency samples per mode.</p>
+    <table>
+      <caption>Measured DMA throughput · Shared DDR</caption>
+      <tbody>
+        <tr><th scope="row">Fixed 50% limit</th><td>381.46 MiB/s</td></tr>
+        <tr><th scope="row">Adaptive limit</th><td>426.12 MiB/s</td></tr>
+      </tbody>
+    </table>
+    <p>Adaptive control raised throughput by 11.71% over the fixed 50% limit. CPU latency exceeded the target in 17 of 300 samples (5.67%), compared with zero under the fixed limit.</p>
+    <div class="links">
+      <a href="https://github.com/kdukbe/AdaptiveDMA-SoC">Repository <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/kdukbe/AdaptiveDMA-SoC/blob/main/docs/PROJECT_REPORT.pdf">Report (PDF) <span aria-hidden="true">↗</span></a>
+    </div>
+    <a class="return" href="#projects">Back to projects ↑</a>
+  </section>
+
+  <section class="notes wrap" id="pipeline" aria-labelledby="pipeline-heading">
+    <p class="meta">Course project · Apr – May 2026</p>
+    <h2 id="pipeline-heading">RV32I Processor</h2>
+    <figure>
+      <img src="assets/pipeline.svg" width="384" height="218" alt="">
+      <figcaption>Four independent instructions move through five stages. The execute stage is highlighted.</figcaption>
+    </figure>
+    <p>In a two-person team, I worked on pipeline RTL, data hazards and synthesis-driven optimization. We adapted a single-cycle core for matrix multiplication and verified all 192 output values across three tests.</p>
+    <table>
+      <caption>Branch decision · Cycles × clock period</caption>
+      <tbody>
+        <tr><th scope="row">Branch in execute (EX)</th><td>32,941 × 2.43 ns ≈ 80.05 µs</td></tr>
+        <tr><th scope="row">Branch in decode (ID)</th><td>29,841 × 3.35 ns ≈ 99.97 µs</td></tr>
+      </tbody>
+    </table>
+    <p>Resolving branches earlier saved 3,100 cycles, but forwarding the result to the decode stage lengthened the critical path. We kept branch resolution in the execute stage for the shorter total runtime. At a common 4 ns constraint, RTL changes also reduced estimated total power by 23.9% and area by 5.5% from our initial integrated pipeline.</p>
+    <a class="return" href="#projects">Back to projects ↑</a>
+  </section>
 </body>
 </html>
